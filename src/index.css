@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+:root {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  background-color: #f7f7f5; /* Warm warm off-white / light slate canvas */
+  color: #1c1c1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-mono-custom {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* Elegant glass and shadow effects */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(228, 228, 224, 0.8);
+}
+
+.dark-glass-panel {
+  background: rgba(28, 28, 26, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(50, 50, 48, 0.5);
+  color: #f7f7f5;
+}
+
+/* Minimalist elegant table styling */
+th {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #dbdbe5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b5b5c3;
+}
